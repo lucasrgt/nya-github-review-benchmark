@@ -1,0 +1,20 @@
+schema = 1
+id = "NYA-01KYAYA2WBRDY1C7W8H64FFWKG"
+title = "Tenant omitted from profile cache key"
+lesson = "Include every isolation boundary, such as tenant identity, in cache keys to prevent cross-tenant data leakage."
+scope = ["profiles.py"]
+tags = [
+    "cache-key",
+    "multi-tenancy",
+    "tenant-isolation",
+    "data-leakage",
+]
+created_at = "2026-07-24T20:50:43Z"
+
+[[occurrences]]
+occurred_at = "2026-07-24T18:20:31Z"
+source = "https://github.com/lucasrgt/nya-github-review-benchmark/pull/1#discussion_r3647349286"
+reported_by = "github:lucasrgt"
+corrected_by = "git:lucas.tinoco@hotmail.com"
+recorded_by = "nya:collector"
+commit = "9681e4fbdf4e"
